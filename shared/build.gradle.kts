@@ -2,7 +2,7 @@ plugins {
     kotlin("multiplatform")
     kotlin("native.cocoapods")
     id("com.android.library")
-    id("dev.icerock.moko.kswift") version "0.6.1"
+    id("dev.icerock.moko.kswift") version "0.7.0"
 }
 
 kotlin {
